@@ -1,0 +1,5 @@
+{
+  "name": "Phone Lookup",
+  "description": "An application to look up phone number information using various APIs, built with a sleek, modern interface.",
+  "requestFramePermissions": []
+}
